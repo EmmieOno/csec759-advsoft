@@ -74,21 +74,13 @@ export FINAL_DIR="$PROJECT_DIR/final"
 Deploy the additional final evaluation cases:
 
 ```bash
-for page in "$FINAL_DIR"/cases/*.php
-do
-    sudo docker cp "$page" \
-        "dvwa:/var/www/html/$(basename "$page")"
-done
+for page in "$FINAL_DIR"/cases/*.php; do sudo docker cp "$page" "dvwa:/var/www/html/$(basename "$page")"; done
 ```
 
 Deploy the scaling cases:
 
 ```bash
-for page in "$FINAL_DIR"/scaling_cases/*.php
-do
-    sudo docker cp "$page" \
-        "dvwa:/var/www/html/$(basename "$page")"
-done
+for page in "$FINAL_DIR"/scaling_cases/*.php; do sudo docker cp "$page" "dvwa:/var/www/html/$(basename "$page")"; done
 ```
 
 N3 and N4 use the built-in DVWA SQL injection page at Medium and Impossible security, respectively.
