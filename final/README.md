@@ -55,7 +55,7 @@ The final experiments use the existing DVWA and database-proxy environment estab
 Follow the installation and environment setup instructions in the [Assignment 3 README](../Assignment3_Tool/README.md), including:
 
 1. Clone SQLiFuzz and check out the recorded baseline commit.
-2. Apply `sqlifuzz-runtime.patch`.
+2. Apply `sqlifuzz-final-runtime.patch`.
 3. Install the supplied crawler helper and Boolean probing helper.
 4. Install the recorded Python dependencies and Playwright Chromium.
 5. Configure and launch the local DVWA and database-proxy containers.
