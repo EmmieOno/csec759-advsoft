@@ -17,7 +17,7 @@ The evaluation compares the original SQLiFuzz configuration, the full prototype,
 | [Assignment1_Baseline](Assignment1_Baseline/) | Original artifact setup and baseline evaluation |
 | [Assignment2_Failure](Assignment2_Failure/) | Investigation of the Boolean-based detection failure |
 | [Assignment3_Tool](Assignment3_Tool/) | Prototype implementation, unit tests, and pilot evaluation |
-| [final](final/) | Final evaluation, additional cases, scaling experiments, and supporting evidence |
+| [final](final/) | Final evaluation, additional cases, scaling experiments, supporting evidence, and the final report + presentation |
 
 ## Upstream Artifact
 
