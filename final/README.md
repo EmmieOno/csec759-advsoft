@@ -118,6 +118,8 @@ export DVWA_PASS=password
 
 From the configured SQLiFuzz runtime checkout:
 
+```mkdir "$HOME/SQLiFuzz/final_result/FR"```
+
 ```bash
 cd "$HOME/SQLiFuzz" && cp "$A3_DIR/scripts/boolean_probe.py" sqlifuzz/boolean_probe.py && RAW_DIR="$FINAL_DIR/raw_smoke" bash "$A3_DIR/scripts/run_trial.sh" a2_filtered.php primary_case prototype 1 1 1
 ```
