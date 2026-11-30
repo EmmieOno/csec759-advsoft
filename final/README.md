@@ -55,7 +55,7 @@ The final experiments use the existing DVWA and database-proxy environment estab
 Follow the installation and environment setup instructions in the [Assignment 3 README](../Assignment3_Tool/README.md), including:
 
 1. Clone SQLiFuzz and check out the recorded baseline commit.
-2. Apply `sqlifuzz-final-runtime.patch`.
+2. Apply ```sqlifuzz-final-runtime.patch``` instead of the Assignment 3 runtime patch. Both patches apply to the original upstream commit and should not be applied consecutively.
 3. Install the supplied crawler helper and Boolean probing helper.
 4. Install the recorded Python dependencies and Playwright Chromium.
 5. Configure and launch the local DVWA and database-proxy containers.
@@ -107,6 +107,7 @@ The original test output is preserved in [results_of_tests.txt](../Assignment3_T
 
 ## Short Runnable Example
 
+*Runtime checkout paths in the reproduction instructions should be adjusted to match the local installation.
 Complete the environment setup and export the required environment variables:
 
 ```bash
@@ -118,7 +119,7 @@ export DVWA_PASS=password
 
 From the configured SQLiFuzz runtime checkout:
 
-```mkdir "$HOME/SQLiFuzz/final_result/FR"```
+```mkdir -p "$HOME/SQLiFuzz/final_result/FR"```
 
 ```bash
 cd "$HOME/SQLiFuzz" && cp "$A3_DIR/scripts/boolean_probe.py" sqlifuzz/boolean_probe.py && RAW_DIR="$FINAL_DIR/raw_smoke" bash "$A3_DIR/scripts/run_trial.sh" a2_filtered.php primary_case prototype 1 1 1
