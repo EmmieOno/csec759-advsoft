@@ -124,6 +124,8 @@ From the configured SQLiFuzz runtime checkout:
 cd "$HOME/SQLiFuzz" && cp "$A3_DIR/scripts/boolean_probe.py" sqlifuzz/boolean_probe.py && RAW_DIR="$FINAL_DIR/raw_smoke" bash "$A3_DIR/scripts/run_trial.sh" a2_filtered.php primary_case prototype 1 1 1
 ```
 
+The short runnable example was successfully tested using a fresh repository checkout. See [Reproduction Verification](notes/verification.md) for details.
+
 ### Expected Output
 
 ```text
