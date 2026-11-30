@@ -59,7 +59,9 @@ Follow the installation and environment setup instructions in the [Assignment 3 
 3. Install the supplied crawler helper and Boolean probing helper.
 4. Install the recorded Python dependencies and Playwright Chromium.
 5. Configure and launch the local DVWA and database-proxy containers.
-6. Deploy the Assignment 3 PHP cases.
+  - Copy ```Assignment1_Baseline/scripts/docker-compose.yaml``` to ```SQLiFuzz/WUT/dvwa/docker-compose.yaml```
+  - Copy ```Assignment1_Baseline/scripts/config.inc.php``` to ```SQLiFuzz/WUT/dvwa/config/```
+7. Deploy the Assignment 3 PHP cases.
 
 Set the project paths:
 
