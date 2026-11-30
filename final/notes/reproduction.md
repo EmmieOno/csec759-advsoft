@@ -163,13 +163,13 @@ The following commands used the Assignment3 versions of the browser driver and t
 unset DVWA_SECURITY_LEVEL
 
 for seed in 1 2 3; do
-    bash "$FINAL_DIR/scripts/run_trial.sh" \
+    bash "$A3_DIR/scripts/run_trial.sh" \
         n1_safe_reflect.php N1 baseline "$seed" 0 1
 
-    bash "$FINAL_DIR/scripts/run_trial.sh" \
+    bash "$A3_DIR/scripts/run_trial.sh" \
         n1_safe_reflect.php N1 prototype "$seed" 1 1
 
-    bash "$FINAL_DIR/scripts/run_trial.sh" \
+    bash "$A3_DIR/scripts/run_trial.sh" \
         n1_safe_reflect.php N1 ablation "$seed" 1 0
 done
 ```
