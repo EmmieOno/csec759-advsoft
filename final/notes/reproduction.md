@@ -155,7 +155,7 @@ cp "$A3_DIR/scripts/boolean_probe.py" \
     sqlifuzz/boolean_probe.py
 ```
 
-The following commands assume the additional-case experiments used the final versions of the browser driver and trial runner. Use the preserved original driver instead if it was the version used during these trials.
+The following commands used the Assignment3 versions of the browser driver and trial runner. Only the scaling experiment used the final browser driver and trial runner changes.
 
 ### N1 — Safe Reflected-Input Page
 
@@ -324,7 +324,7 @@ python3 "$A3_DIR/scripts/summarize_trials.py" \
     "$FINAL_DIR/reproduction/scaling/results_table.csv"
 ```
 
-The summarization script produces trial-level detection and runtime measurements. Endpoint coverage must be determined separately from the individual endpoint findings recorded in the scanner reports.
+The summarization script produces trial-level detection and runtime measurements. Endpoint coverage must be determined separately from the individual endpoint findings recorded in the scanner reports. Endpoint coverage is determined by counting distinct endpoint paths with reported findings in each trial's saved scanner report. Repeated findings for the same endpoint are counted once. Trials without a final verdict are recorded as timeouts.
 
 ### Expected Results
 
